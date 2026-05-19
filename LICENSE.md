@@ -1,4 +1,4 @@
-# 
+# ultimate bot sniper MEV executor é o melhor bot sniper MEV executor com detecção de gems de baixa capitalização e leilões de gas prioritários. Seguro, confiável e otimizado para
 
 
 
